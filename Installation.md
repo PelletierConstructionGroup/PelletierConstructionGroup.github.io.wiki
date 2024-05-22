@@ -18,6 +18,6 @@ Follow these steps to set up the project on your local machine:
     ```bash
     cd PelletierConstructionGroup.github.io
     ```
-3. **To view the page locally in your browser, open the html file using Live Server, or locally with File Explorer.** 
+3. **To view a page locally in your browser, open the html file using Live Server, or locally with File Explorer.** 
 
 The main branch of the application is being deployed live [here](https://pelletierconstructiongroup.github.io/).
