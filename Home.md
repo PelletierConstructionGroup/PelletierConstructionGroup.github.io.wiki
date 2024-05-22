@@ -11,7 +11,7 @@ This section outlines the development environment and practices.
 [GitHub Flow Branching Strategy.pdf](https://github.com/SeattleColleges/nsc-events-nestjs/files/12754710/GitHub.Flow.Branching.Strategy.pdf)
 
 ## Purpose
-The repository hosts a JavaScript application with React designed to serve as a portfolio displaying the work of Pelletier Construction Group.
+The repository hosts an application with built with HTML, CSS, JavaScript, and React designed to serve as a portfolio displaying the work of Pelletier Construction Group.
 
 ## Technologies
 HTML, CSS, JavaScript, and React were used for dynamic content handling on the frontend. Google Maps API was used for embedding interactive maps.
